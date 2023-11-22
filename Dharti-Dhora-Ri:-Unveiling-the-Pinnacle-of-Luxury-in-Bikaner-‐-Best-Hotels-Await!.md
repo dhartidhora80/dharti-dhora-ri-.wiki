@@ -1,0 +1,3 @@
+
+Discover the epitome of opulence and comfort at Dharti Dhora Ri, one of the[ finest hotels in Bikaner](https://dhartidhorari.in/stay/). Immerse yourself in a world of regal charm and modern indulgence as you experience impeccable hospitality in a setting that seamlessly blends tradition with contemporary luxury. From lavishly appointed rooms to exquisite dining options, Dharti Dhora Ri promises an unforgettable stay amidst the rich cultural tapestry of Bikaner. Your quest for [the best hotels](https://dhartidhorari.in/stay/) ends here – welcome to a realm where every moment is designed to exceed your expectations. "
+![](https://dhartidhorari.in/wp-content/uploads/2023/05/Deluxe-Luxury-Room-4-1.jpg)
